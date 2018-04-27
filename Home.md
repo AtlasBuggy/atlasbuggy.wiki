@@ -1,3 +1,6 @@
+!!Out of date!!
+Will update at some point in the future.
+
 # Introduction 
 
 The Atlasbuggy library is a python-based robotics software framework which attempts to combat the complexity and steep learning curve of other robotics frameworks such as ROS (Robotics Operating System). It works similarly to ROS in that it functions on a subscription and datastream based system, meaning we can have separate systems function and communicate with each other simultaneously. 
